@@ -1,0 +1,19 @@
+[project]
+name = "expense-tracker-mpc-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Jaydeep Patwa", email = "jaydeeppatwa123@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=4.2.7",
+]
+
+[project.scripts]
+expense-tracker-mpc-server = "expense_tracker_mpc_server.main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
